@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinas Perikanan Kabupaten Subang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR CUSTOM -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-fish">🐟</div>
+      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+      <p class="loader-text">Memuat Lautan Data...</p>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">🐠</div>
+        <div class="logo-text">
+          <span class="logo-main">DISKAN</span>
+          <span class="logo-sub">Kab. Subang</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Beranda</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#program" class="nav-link">Program</a></li>
+        <li><a href="#statistik" class="nav-link">Statistik</a></li>
+        <li><a href="#galeri" class="nav-link">Galeri</a></li>
+        <li><a href="#berita" class="nav-link">Berita</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#kontak" class="btn-nav">Hubungi Kami</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="wave-container">
+        <svg class="wave wave1" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path fill="rgba(0,150,136,0.3)" d="M0,160L48,144C96,128,192,96,288,106.7C384,117,480,171,576,181.3C672,192,768,160,864,138.7C960,117,1056,107,1152,117.3C1248,128,1344,160,1392,176L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"/>
+        </svg>
+        <svg class="wave wave2" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path fill="rgba(0,188,212,0.2)" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,197.3C672,192,768,160,864,154.7C960,149,1056,171,1152,176C1248,181,1344,171,1392,165.3L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"/>
+        </svg>
+      </div>
+      <div class="bubbles" id="bubbles"></div>
+      <div class="fish-swim" id="fishSwim"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Kabupaten Subang — Jawa Barat
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">Dinas</span>
+        <span class="title-line gradient-text">Perikanan</span>
+        <span class="title-line">Kabupaten Subang</span>
+      </h1>
+      <p class="hero-desc">
+        Membangun sektor perikanan yang modern, berkelanjutan, dan berdaya saing tinggi untuk kesejahteraan masyarakat Subang.
+      </p>
+      <div class="hero-actions">
+        <a href="#program" class="btn-primary">
+          <span>Jelajahi Program</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#tentang" class="btn-secondary">
+          <span>Tentang Kami</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="12500">0</span>
+          <span class="stat-unit">Ton</span>
+          <span class="stat-label">Produksi/Tahun</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="8400">0</span>
+          <span class="stat-unit">+</span>
+          <span class="stat-label">Nelayan Aktif</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="24">0</span>
+          <span class="stat-unit">Kec</span>
+          <span class="stat-label">Wilayah Binaan</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card-float card1">
+        <div class="card-icon">🦐</div>
+        <div class="card-info">
+          <span class="card-title">Udang Vaname</span>
+          <span class="card-val">+32% Produksi</span>
+        </div>
+      </div>
+      <div class="hero-card-float card2">
+        <div class="card-icon">🐟</div>
+        <div class="card-info">
+          <span class="card-title">Ikan Bandeng</span>
+          <span class="card-val">Unggulan Subang</span>
+        </div>
+      </div>
+      <div class="hero-card-float card3">
+        <div class="card-icon">🌊</div>
+        <div class="card-info">
+          <span class="card-title">Budidaya Laut</span>
+          <span class="card-val">1.200 Ha</span>
+        </div>
+      </div>
+      <div class="hero-globe">
+        <div class="globe-ring ring1"></div>
+        <div class="globe-ring ring2"></div>
+        <div class="globe-ring ring3"></div>
+        <div class="globe-center">🐠</div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>🐟 Produksi Perikanan Subang 2024 Meningkat 18%</span>
+      <span>🦐 Program Bantuan Benih Udang Vaname Dibuka</span>
+      <span>🌊 Festival Ikan Subang 2025 — 15 Juni</span>
+      <span>🏆 Subang Raih Penghargaan Daerah Perikanan Terbaik Jabar</span>
+      <span>📋 Pendaftaran KUB Nelayan Periode II Dibuka</span>
+      <span>🐠 Ekspor Ikan Hias Subang Tembus Pasar Eropa</span>
+      <span>🌿 Program Mangrove Pesisir Subang Berhasil Tanam 50.000 Bibit</span>
+      <span>🐟 Produksi Perikanan Subang 2024 Meningkat 18%</span>
+      <span>🦐 Program Bantuan Benih Udang Vaname Dibuka</span>
+      <span>🌊 Festival Ikan Subang 2025 — 15 Juni</span>
+      <span>🏆 Subang Raih Penghargaan Daerah Perikanan Terbaik Jabar</span>
+      <span>📋 Pendaftaran KUB Nelayan Periode II Dibuka</span>
+      <span>🐠 Ekspor Ikan Hias Subang Tembus Pasar Eropa</span>
+      <span>🌿 Program Mangrove Pesisir Subang Berhasil Tanam 50.000 Bibit</span>
+    </div>
+  </div>
+
+  <!-- TENTANG SECTION -->
+  <section class="tentang" id="tentang">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Tentang Kami</div>
+        <h2 class="section-title">Mengenal <span class="gradient-text">Dinas Perikanan</span><br/>Kabupaten Subang</h2>
+        <p class="section-desc">Lembaga pemerintah yang berkomitmen memajukan sektor perikanan demi kesejahteraan nelayan dan masyarakat Subang.</p>
+      </div>
+
+      <div class="tentang-grid">
+        <div class="tentang-visual">
+          <div class="visual-card main-card">
+            <div class="vc-header">
+              <div class="vc-icon">🏛️</div>
+              <div>
+                <h3>Dinas Perikanan</h3>
+                <p>Kabupaten Subang</p>
+              </div>
+            </div>
+            <div class="vc-body">
+              <p>Dinas Perikanan Kabupaten Subang adalah instansi pemerintah daerah yang bertanggung jawab dalam pengelolaan, pengembangan, dan pemberdayaan sektor perikanan di wilayah Kabupaten Subang, Jawa Barat.</p>
+            </div>
+            <div class="vc-tags">
+              <span class="tag">Perikanan Tangkap</span>
+              <span class="tag">Budidaya</span>
+              <span class="tag">Pengolahan</span>
+              <span class="tag">Pemasaran</span>
+            </div>
+          </div>
+          <div class="visual-card mini-card mc1">
+            <div class="mc-icon">🎯</div>
+            <h4>Visi</h4>
+            <p>Terwujudnya perikanan Subang yang maju, mandiri, dan berkelanjutan</p>
+          </div>
+          <div class="visual-card mini-card mc2">
+            <div class="mc-icon">🚀</div>
+            <h4>Misi</h4>
+            <p>Meningkatkan produksi, kualitas, dan daya saing produk perikanan</p>
+          </div>
+        </div>
+
+        <div class="tentang-info">
+          <div class="info-tabs">
+            <button class="tab-btn active" data-tab="sejarah">Sejarah</button>
+            <button class="tab-btn" data-tab="tugas">Tugas & Fungsi</button>
+            <button class="tab-btn" data-tab="struktur">Struktur</button>
+          </div>
+          <div class="tab-content active" id="tab-sejarah">
+            <h3>Sejarah Singkat</h3>
+            <p>Dinas Perikanan Kabupaten Subang telah berdiri sejak era otonomi daerah dan terus berkembang menjadi lembaga yang profesional dalam mengelola potensi perikanan Subang yang sangat besar.</p>
+            <p>Dengan garis pantai sepanjang ±65 km dan ribuan hektar tambak, Subang memiliki potensi perikanan yang luar biasa baik dari sektor tangkap maupun budidaya.</p>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-year">2001</span>
+                  <p>Pembentukan Dinas Perikanan Kab. Subang</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-year">2010</span>
+                  <p>Pengembangan program budidaya udang vaname</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-year">2018</span>
+                  <p>Digitalisasi layanan dan sistem informasi perikanan</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-year">2024</span>
+                  <p>Penghargaan Daerah Perikanan Terbaik Jawa Barat</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-content" id="tab-tugas">
+            <h3>Tugas & Fungsi</h3>
+            <ul class="func-list">
+              <li><span class="fl-icon">📊</span> Perumusan kebijakan teknis bidang perikanan</li>
+              <li><span class="fl-icon">🌱</span> Pembinaan dan pengembangan budidaya perikanan</li>
+              <li><span class="fl-icon">⚓</span> Pengelolaan perikanan tangkap dan nelayan</li>
+              <li><span class="fl-icon">🏭</span> Pengawasan mutu dan pengolahan hasil perikanan</li>
+              <li><span class="fl-icon">📈</span> Pengembangan usaha dan pemasaran produk perikanan</li>
+              <li><span class="fl-icon">🤝</span> Pemberdayaan masyarakat nelayan dan pembudidaya</li>
+              <li><span class="fl-icon">🔬</span> Penelitian dan pengembangan teknologi perikanan</li>
+            </ul>
+          </div>
+          <div class="tab-content" id="tab-struktur">
+            <h3>Struktur Organisasi</h3>
+            <div class="org-chart">
+              <div class="org-node top-node">
+                <div class="on-icon">👤</div>
+                <span>Kepala Dinas</span>
+              </div>
+              <div class="org-row">
+                <div class="org-node">
+                  <div class="on-icon">📋</div>
+                  <span>Sekretariat</span>
+                </div>
+                <div class="org-node">
+                  <div class="on-icon">🌊</div>
+                  <span>Bid. Tangkap</span>
+                </div>
+                <div class="org-node">
+                  <div class="on-icon">🌱</div>
+                  <span>Bid. Budidaya</span>
+                </div>
+                <div class="org-node">
+                  <div class="on-icon">🏭</div>
+                  <span>Bid. P2HP</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM SECTION -->
+  <section class="program" id="program">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Program Unggulan</div>
+        <h2 class="section-title">Program <span class="gradient-text">Strategis</span><br/>Kami</h2>
+        <p class="section-desc">Berbagai program inovatif untuk mendorong kemajuan sektor perikanan Kabupaten Subang.</p>
+      </div>
+
+      <div class="program-grid">
+        <div class="program-card" data-aos="fade-up" data-delay="0">
+          <div class="pc-glow"></div>
+          <div class="pc-icon-wrap">
+            <div class="pc-icon">🦐</div>
+          </div>
+          <h3>Budidaya Udang Vaname</h3>
+          <p>Program intensifikasi budidaya udang vaname dengan teknologi bioflok untuk meningkatkan produktivitas tambak.</p>
+          <div class="pc-stats">
+            <div class="pcs-item">
+              <span class="pcs-val">2.400</span>
+              <span class="pcs-label">Ha Tambak</span>
+            </div>
+            <div class="pcs-item">
+              <span class="pcs-val">4.200</span>
+              <span class="pcs-label">Pembudidaya</span>
+            </div>
+          </div>
+          <div class="pc-progress">
+            <div class="pcp-label">
+              <span>Target 2025</span>
+              <span>78%</span>
+            </div>
+            <div class="pcp-bar"><div class="pcp-fill" style="width:78%"></div></div>
+          </div>
+          <a href="#" class="pc-link">Selengkapnya →</a>
+        </div>
+
+        <div class="program-card featured" data-aos="fade-up" data-delay="100">
+          <div class="pc-glow"></div>
+          <div class="pc-badge">Unggulan</div>
+          <div class="pc-icon-wrap">
+            <div class="pc-icon">🐟</div>
+          </div>
+          <h3>Pengembangan Ikan Bandeng</h3>
+          <p>Subang sebagai sentra ikan bandeng Jawa Barat dengan program pembibitan, budidaya, dan pengolahan terpadu.</p>
+          <div class="pc-stats">
+            <div class="pcs-item">
+              <span class="pcs-val">5.600</span>
+              <span class="pcs-label">Ton/Tahun</span>
+            </div>
+            <div class="pcs-item">
+              <span class="pcs-val">3.100</span>
+              <span class="pcs-label">Pembudidaya</span>
+            </div>
+          </div>
+          <div class="pc-progress">
+            <div class="pcp-label">
+              <span>Target 2025</span>
+              <span>92%</span>
+            </div>
+            <div class="pcp-bar"><div class="pcp-fill" style="width:92%"></div></div>
+          </div>
+          <a href="#" class="pc-link">Selengkapnya →</a>
+        </div>
+
+        <div class="program-card" data-aos="fade-up" data-delay="200">
+          <div class="pc-glow"></div>
+          <div class="pc-icon-wrap">
+            <div class="pc-icon">🎣</div>
+          </div>
+          <h3>Pemberdayaan Nelayan</h3>
+          <p>Program pelatihan, bantuan alat tangkap, dan akses permodalan bagi nelayan tradisional Subang.</p>
+          <div class="pc-stats">
+            <div class="pcs-item">
+              <span class="pcs-val">8.400</span>
+              <span class="pcs-label">Nelayan</span>
+            </div>
+            <div class="pcs-item">
+              <span class="pcs-val">156</span>
+              <span class="pcs-label">KUB Aktif</span>
+            </div>
+          </div>
+          <div class="pc-progress">
+            <div class="pcp-label">
+              <span>Target 2025</span>
+              <span>65%</span>
+            </div>
+            <div class="pcp-bar"><div class="pcp-fill" style="width:65%"></div></div>
+          </div>
+          <a href="#" class="pc-link">Selengkapnya →</a>
+        </div>
+
+        <div class="program-card" data-aos="fade-up" data-delay="300">
+          <div class="pc-glow"></div>
+          <div class="pc-icon-wrap">
+            <div class="pc-icon">🌿</div>
+          </div>
+          <h3>Konservasi Mangrove</h3>
+          <p>Rehabilitasi ekosistem mangrove pesisir Subang untuk menjaga keberlanjutan sumber daya perikanan.</p>
+          <div class="pc-stats">
+            <div class="pcs-item">
+              <span class="pcs-val">50K</span>
+              <span class="pcs-label">Bibit Tanam</span>
+            </div>
+            <div class="pcs-item">
+              <span class="pcs-val">320</span>
+              <span class="pcs-label">Ha Kawasan</span>
+            </div>
+          </div>
+          <div class="pc-progress">
+            <div class="pcp-label">
+              <span>Target 2025</span>
+              <span>55%</span>
+            </div>
+            <div class="pcp-bar"><div class="pcp-fill" style="width:55%"></div></div>
+          </div>
+          <a href="#" class="pc-link">Selengkapnya →</a>
+        </div>
+
+        <div class="program-card" data-aos="fade-up" data-delay="400">
+          <div class="pc-glow"></div>
+          <div class="pc-icon-wrap">
+            <div class="pc-icon">🏭</div>
+          </div>
+          <h3>Pengolahan Hasil Perikanan</h3>
+          <p>Pengembangan industri pengolahan ikan untuk meningkatkan nilai tambah dan daya saing produk perikanan Subang.</p>
+          <div class="pc-stats">
+            <div class="pcs-item">
+              <span class="pcs-val">240</span>
+              <span class="pcs-label">Unit Usaha</span>
+            </div>
+            <div class="pcs-item">
+              <span class="pcs-val">1.800</span>
+              <span class="pcs-label">Tenaga Kerja</span>
+            </div>
+          </div>
+          <div class="pc-progress">
+            <div class="pcp-label">
+              <span>Target 2025</span>
+              <span>70%</span>
+            </div>
+            <div class="pcp-bar"><div class="pcp-fill" style="width:70%"></div></div>
+          </div>
+          <a href="#" class="pc-link">Selengkapnya →</a>
+        </div>
+
+        <div class="program-card" data-aos="fade-up" data-delay="500">
+          <div class="pc-glow"></div>
+          <div class="pc-icon-wrap">
+            <div class="pc-icon">💻</div>
+          </div>
+          <h3>Digitalisasi Perikanan</h3>
+          <p>Implementasi teknologi digital untuk monitoring tambak, sistem informasi nelayan, dan e-commerce produk perikanan.</p>
+          <div class="pc-stats">
+            <div class="pcs-item">
+              <span class="pcs-val">12</span>
+              <span class="pcs-label">Aplikasi</span>
+            </div>
+            <div class="pcs-item">
+              <span class="pcs-val">3.200</span>
+              <span class="pcs-label">Pengguna</span>
+            </div>
+          </div>
+          <div class="pc-progress">
+            <div class="pcp-label">
+              <span>Target 2025</span>
+              <span>45%</span>
+            </div>
+            <div class="pcp-bar"><div class="pcp-fill" style="width:45%"></div></div>
+          </div>
+          <a href="#" class="pc-link">Selengkapnya →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTIK SECTION -->
+  <section class="statistik" id="statistik">
+    <div class="stats-bg">
+      <div class="stats-wave"></div>
+    </div>
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-tag light">Data & Statistik</div>
+        <h2 class="section-title">Angka Bicara <span class="gradient-text-light">Fakta</span></h2>
+        <p class="section-desc light">Data produksi dan perkembangan sektor perikanan Kabupaten Subang.</p>
+      </div>
+
+      <div class="stats-dashboard">
+        <div class="stats-main">
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>Produksi Perikanan 2020–2024</h3>
+              <div class="chart-legend">
+                <span class="leg-item"><span class="leg-dot" style="background:#00BCD4"></span>Budidaya</span>
+                <span class="leg-item"><span class="leg-dot" style="background:#009688"></span>Tangkap</span>
+              </div>
+            </div>
+            <div class="chart-area">
+              <canvas id="produksiChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-side">
+          <div class="stat-card">
+            <div class="sc-icon">🐟</div>
+            <div class="sc-info">
+              <span class="sc-val counter" data-target="12500">0</span>
+              <span class="sc-unit">Ton</span>
+              <span class="sc-label">Total Produksi 2024</span>
+            </div>
+            <div class="sc-trend up">↑ 18%</div>
+          </div>
+          <div class="stat-card">
+            <div class="sc-icon">👨‍🎣</div>
+            <div class="sc-info">
+              <span class="sc-val counter" data-target="8400">0</span>
+              <span class="sc-unit">Orang</span>
+              <span class="sc-label">Nelayan Terdaftar</span>
+            </div>
+            <div class="sc-trend up">↑ 5%</div>
+          </div>
+          <div class="stat-card">
+            <div class="sc-icon">🌊</div>
+            <div class="sc-info">
+              <span class="sc-val counter" data-target="3600">0</span>
+              <span class="sc-unit">Ha</span>
+              <span class="sc-label">Luas Tambak Aktif</span>
+            </div>
+            <div class="sc-trend up">↑ 12%</div>
+          </div>
+          <div class="stat-card">
+            <div class="sc-icon">💰</div>
+            <div class="sc-info">
+              <span class="sc-val counter" data-target="485">0</span>
+              <span class="sc-unit">M</span>
+              <span class="sc-label">Nilai Produksi (Rp)</span>
+            </div>
+            <div class="sc-trend up">↑ 22%</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="komoditas-grid">
+        <div class="komoditas-card">
+          <div class="kc-header">
+            <span class="kc-icon">🦐</span>
+            <h4>Udang Vaname</h4>
+          </div>
+          <div class="kc-bar-wrap">
+            <div class="kc-bar" style="--w:85%">
+              <div class="kc-fill"></div>
+            </div>
+            <span class="kc-pct">85%</span>
+          </div>
+          <span class="kc-val">4.200 Ton</span>
+        </div>
+        <div class="komoditas-card">
+          <div class="kc-header">
+            <span class="kc-icon">🐟</span>
+            <h4>Ikan Bandeng</h4>
+          </div>
+          <div class="kc-bar-wrap">
+            <div class="kc-bar" style="--w:72%">
+              <div class="kc-fill"></div>
+            </div>
+            <span class="kc-pct">72%</span>
+          </div>
+          <span class="kc-val">3.600 Ton</span>
+        </div>
+        <div class="komoditas-card">
+          <div class="kc-header">
+            <span class="kc-icon">🦑</span>
+            <h4>Cumi-cumi</h4>
+          </div>
+          <div class="kc-bar-wrap">
+            <div class="kc-bar" style="--w:45%">
+              <div class="kc-fill"></div>
+            </div>
+            <span class="kc-pct">45%</span>
+          </div>
+          <span class="kc-val">1.800 Ton</span>
+        </div>
+        <div class="komoditas-card">
+          <div class="kc-header">
+            <span class="kc-icon">🦀</span>
+            <h4>Kepiting</h4>
+          </div>
+          <div class="kc-bar-wrap">
+            <div class="kc-bar" style="--w:38%">
+              <div class="kc-fill"></div>
+            </div>
+            <span class="kc-pct">38%</span>
+          </div>
+          <span class="kc-val">950 Ton</span>
+        </div>
+        <div class="komoditas-card">
+          <div class="kc-header">
+            <span class="kc-icon">🐠</span>
+            <h4>Ikan Hias</h4>
+          </div>
+          <div class="kc-bar-wrap">
+            <div class="kc-bar" style="--w:28%">
+              <div class="kc-fill"></div>
+            </div>
+            <span class="kc-pct">28%</span>
+          </div>
+          <span class="kc-val">1.2 Juta Ekor</span>
+        </div>
+        <div class="komoditas-card">
+          <div class="kc-header">
+            <span class="kc-icon">🐙</span>
+            <h4>Lainnya</h4>
+          </div>
+          <div class="kc-bar-wrap">
+            <div class="kc-bar" style="--w:20%">
+              <div class="kc-fill"></div>
+            </div>
+            <span class="kc-pct">20%</span>
+          </div>
+          <span class="kc-val">950 Ton</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI SECTION -->
+  <section class="galeri" id="galeri">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Galeri</div>
+        <h2 class="section-title">Potret <span class="gradient-text">Perikanan</span><br/>Subang</h2>
+        <p class="section-desc">Dokumentasi kegiatan dan potensi perikanan Kabupaten Subang.</p>
+      </div>
+
+      <div class="galeri-filter">
+        <button class="gf-btn active" data-filter="all">Semua</button>
+        <button class="gf-btn" data-filter="budidaya">Budidaya</button>
+        <button class="gf-btn" data-filter="tangkap">Tangkap</button>
+        <button class="gf-btn" data-filter="pengolahan">Pengolahan</button>
+        <button class="gf-btn" data-filter="kegiatan">Kegiatan</button>
+      </div>
+
+      <div class="galeri-grid" id="galeriGrid">
+        <div class="galeri-item" data-cat="budidaya">
+          <div class="gi-inner">
+            <div class="gi-img" style="background: linear-gradient(135deg, #006064, #00BCD4)">
+              <div class="gi-emoji">🦐</div>
+            </div>
+            <div class="gi-overlay">
+              <h4>Tambak Udang Vaname</h4>
+              <p>Kec. Blanakan, Subang</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeri-item large" data-cat="tangkap">
+          <div class="gi-inner">
+            <div class="gi-img" style="background: linear-gradient(135deg, #01579B, #0288D1)">
+              <div class="gi-emoji">⛵</div>
+            </div>
+            <div class="gi-overlay">
+              <h4>Armada Nelayan Subang</h4>
+              <p>Pantai Pondok Bali</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeri-item" data-cat="pengolahan">
+          <div class="gi-inner">
+            <div class="gi-img" style="background: linear-gradient(135deg, #1B5E20, #43A047)">
+              <div class="gi-emoji">🏭</div>
+            </div>
+            <div class="gi-overlay">
+              <h4>Unit Pengolahan Ikan</h4>
+              <p>Kec. Pusakanagara</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeri-item" data-cat="kegiatan">
+          <div class="gi-inner">
+            <div class="gi-img" style="background: linear-gradient(135deg, #4A148C, #7B1FA2)">
+              <div class="gi-emoji">🎓</div>
+            </div>
+            <div class="gi-overlay">
+              <h4>Pelatihan Nelayan</h4>
+              <p>Balai Diklat Perikanan</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeri-item" data-cat="budidaya">
+          <div class="gi-inner">
+            <div class="gi-img" style="background: linear-gradient(135deg, #004D40, #00897B)">
+              <div class="gi-emoji">🌿</div>
+            </div>
+            <div class="gi-overlay">
+              <h4>Kawasan Mangrove</h4>
+              <p>Pesisir Utara Subang</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeri-item large" data-cat="kegiatan">
+          <div class="gi-inner">
+            <div class="gi-img" style="background: linear-gradient(135deg, #BF360C, #E64A19)">
+              <div class="gi-emoji">🏆</div>
+            </div>
+            <div class="gi-overlay">
+              <h4>Festival Ikan Subang 2024</h4>
+              <p>Alun-alun Subang</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeri-item" data-cat="tangkap">
+          <div class="gi-inner">
+            <div class="gi-img" style="background: linear-gradient(135deg, #0D47A1, #1565C0)">
+              <div class="gi-emoji">🎣</div>
+            </div>
+            <div class="gi-overlay">
+              <h4>Nelayan Tradisional</h4>
+              <p>Pantai Patimban</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeri-item" data-cat="pengolahan">
+          <div class="gi-inner">
+            <div class="gi-img" style="background: linear-gradient(135deg, #33691E, #558B2F)">
+              <div class="gi-emoji">🐟</div>
+            </div>
+            <div class="gi-overlay">
+              <h4>Produk Olahan Bandeng</h4>
+              <p>UMKM Perikanan Subang</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BERITA SECTION -->
+  <section class="berita" id="berita">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Berita & Info</div>
+        <h2 class="section-title">Update <span class="gradient-text">Terkini</span></h2>
+        <p class="section-desc">Informasi terbaru seputar kegiatan dan program Dinas Perikanan Kabupaten Subang.</p>
+      </div>
+
+      <div class="berita-grid">
+        <div class="berita-featured">
+          <div class="bf-img" style="background: linear-gradient(135deg, #006064 0%, #00ACC1 100%)">
+            <div class="bf-emoji">🏆</div>
+            <div class="bf-badge">Terbaru</div>
+          </div>
+          <div class="bf-content">
+            <div class="bf-meta">
+              <span class="bf-cat">Prestasi</span>
+              <span class="bf-date">10 Mei 2025</span>
+            </div>
+            <h3>Subang Raih Penghargaan Daerah Perikanan Terbaik Jawa Barat 2025</h3>
+            <p>Kabupaten Subang berhasil meraih penghargaan bergengsi sebagai daerah dengan pengelolaan perikanan terbaik di Jawa Barat berkat inovasi program budidaya dan pemberdayaan nelayan.</p>
+            <a href="#" class="read-more">Baca Selengkapnya →</a>
+          </div>
+        </div>
+
+        <div class="berita-list">
+          <div class="bl-item">
+            <div class="bli-img" style="background: linear-gradient(135deg, #1565C0, #0288D1)">
+              <span>🦐</span>
+            </div>
+            <div class="bli-content">
+              <div class="bli-meta">
+                <span class="bf-cat">Program</span>
+                <span class="bf-date">5 Mei 2025</span>
+              </div>
+              <h4>Bantuan Benih Udang Vaname untuk 500 Pembudidaya</h4>
+              <p>Dinas Perikanan menyalurkan bantuan benih udang vaname berkualitas tinggi kepada 500 pembudidaya di 8 kecamatan.</p>
+              <a href="#" class="read-more">Baca →</a>
+            </div>
+          </div>
+          <div class="bl-item">
+            <div class="bli-img" style="background: linear-gradient(135deg, #2E7D32, #43A047)">
+              <span>🌿</span>
+            </div>
+            <div class="bli-content">
+              <div class="bli-meta">
+                <span class="bf-cat">Lingkungan</span>
+                <span class="bf-date">28 Apr 2025</span>
+              </div>
+              <h4>Penanaman 50.000 Bibit Mangrove di Pesisir Subang</h4>
+              <p>Program rehabilitasi mangrove berhasil menanam 50.000 bibit di sepanjang pesisir utara Kabupaten Subang.</p>
+              <a href="#" class="read-more">Baca →</a>
+            </div>
+          </div>
+          <div class="bl-item">
+            <div class="bli-img" style="background: linear-gradient(135deg, #6A1B9A, #8E24AA)">
+              <span>💻</span>
+            </div>
+            <div class="bli-content">
+              <div class="bli-meta">
+                <span class="bf-cat">Teknologi</span>
+                <span class="bf-date">20 Apr 2025</span>
+              </div>
+              <h4>Peluncuran Aplikasi SiKAN — Sistem Informasi Kelautan dan Perikanan</h4>
+              <p>Dinas Perikanan meluncurkan aplikasi digital SiKAN untuk memudahkan nelayan mengakses informasi dan layanan.</p>
+              <a href="#" class="read-more">Baca →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="berita-more">
+        <a href="#" class="btn-outline">Lihat Semua Berita</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYANAN SECTION -->
+  <section class="layanan" id="layanan">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Layanan</div>
+        <h2 class="section-title">Layanan <span class="gradient-text">Kami</span></h2>
+        <p class="section-desc">Berbagai layanan yang tersedia untuk masyarakat dan pelaku usaha perikanan.</p>
+      </div>
+
+      <div class="layanan-grid">
+        <div class="layanan-card">
+          <div class="lc-icon">📋</div>
+          <h3>Perizinan Usaha</h3>
+          <p>Pengurusan izin usaha perikanan budidaya dan tangkap secara online dan offline.</p>
+          <div class="lc-footer">
+            <span class="lc-time">⏱ 3-5 Hari Kerja</span>
+            <a href="#" class="lc-btn">Ajukan</a>
+          </div>
+        </div>
+        <div class="layanan-card">
+          <div class="lc-icon">🌱</div>
+          <h3>Bantuan Benih</h3>
+          <p>Program bantuan benih ikan dan udang berkualitas untuk pembudidaya terdaftar.</p>
+          <div class="lc-footer">
+            <span class="lc-time">⏱ Sesuai Jadwal</span>
+            <a href="#" class="lc-btn">Daftar</a>
+          </div>
+        </div>
+        <div class="layanan-card">
+          <div class="lc-icon">🎓</div>
+          <h3>Pelatihan & Diklat</h3>
+          <p>Pelatihan teknis budidaya, pengolahan, dan manajemen usaha perikanan.</p>
+          <div class="lc-footer">
+            <span class="lc-time">⏱ Berkala</span>
+            <a href="#" class="lc-btn">Daftar</a>
+          </div>
+        </div>
+        <div class="layanan-card">
+          <div class="lc-icon">🔬</div>
+          <h3>Uji Lab Kualitas</h3>
+          <p>Pengujian kualitas air tambak dan produk perikanan di laboratorium terakreditasi.</p>
+          <div class="lc-footer">
+            <span class="lc-time">⏱ 2-3 Hari Kerja</span>
+            <a href="#" class="lc-btn">Ajukan</a>
+          </div>
+        </div>
+        <div class="layanan-card">
+          <div class="lc-icon">💊</div>
+          <h3>Konsultasi Teknis</h3>
+          <p>Konsultasi gratis dengan penyuluh perikanan untuk masalah budidaya dan usaha.</p>
+          <div class="lc-footer">
+            <span class="lc-time">⏱ Setiap Hari Kerja</span>
+            <a href="#" class="lc-btn">Konsultasi</a>
+          </div>
+        </div>
+        <div class="layanan-card">
+          <div class="lc-icon">📊</div>
+          <h3>Data & Statistik</h3>
+          <p>Akses data produksi, harga, dan informasi pasar perikanan Kabupaten Subang.</p>
+          <div class="lc-footer">
+            <span class="lc-time">⏱ Real-time</span>
+            <a href="#" class="lc-btn">Akses</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK SECTION -->
+  <section class="kontak" id="kontak">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Kontak</div>
+        <h2 class="section-title">Hubungi <span class="gradient-text">Kami</span></h2>
+        <p class="section-desc">Kami siap membantu Anda. Hubungi kami melalui berbagai saluran komunikasi.</p>
+      </div>
+
+      <div class="kontak-grid">
+        <div class="kontak-info">
+          <div class="ki-card">
+            <div class="ki-icon">📍</div>
+            <div class="ki-content">
+              <h4>Alamat Kantor</h4>
+              <p>Jl. Brigjen Katamso No. 1, Subang, Jawa Barat 41211</p>
+            </div>
+          </div>
+          <div class="ki-card">
+            <div class="ki-icon">📞</div>
+            <div class="ki-content">
+              <h4>Telepon</h4>
+              <p>(0260) 411234</p>
+              <p>WhatsApp: 0812-3456-7890</p>
+            </div>
+          </div>
+          <div class="ki-card">
+            <div class="ki-icon">📧</div>
+            <div class="ki-content">
+              <h4>Email</h4>
+              <p>diskan@subangkab.go.id</p>
+              <p>info.perikanan.subang@gmail.com</p>
+            </div>
+          </div>
+          <div class="ki-card">
+            <div class="ki-icon">🕐</div>
+            <div class="ki-content">
+              <h4>Jam Operasional</h4>
+              <p>Senin – Jumat: 08.00 – 16.00 WIB</p>
+              <p>Sabtu – Minggu: Tutup</p>
+            </div>
+          </div>
+
+          <div class="sosmed-links">
+            <h4>Ikuti Kami</h4>
+            <div class="sm-grid">
+              <a href="#" class="sm-btn fb">📘 Facebook</a>
+              <a href="#" class="sm-btn ig">📸 Instagram</a>
+              <a href="#" class="sm-btn yt">▶️ YouTube</a>
+              <a href="#" class="sm-btn tw">🐦 Twitter/X</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="kontak-form">
+          <form class="form-card" id="contactForm">
+            <h3>Kirim Pesan</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" placeholder="Masukkan nama Anda" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="email@contoh.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>No. Telepon</label>
+              <input type="tel" placeholder="08xx-xxxx-xxxx" />
+            </div>
+            <div class="form-group">
+              <label>Subjek</label>
+              <select>
+                <option value="">Pilih Subjek</option>
+                <option>Perizinan Usaha</option>
+                <option>Bantuan Benih</option>
+                <option>Pelatihan</option>
+                <option>Konsultasi Teknis</option>
+                <option>Pengaduan</option>
+                <option>Lainnya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Pesan</label>
+              <textarea rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span>Kirim Pesan</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#0a1628" d="M0,40L48,45.3C96,51,192,61,288,58.7C384,56,480,40,576,37.3C672,35,768,45,864,50.7C960,56,1056,56,1152,50.7C1248,45,1344,35,1392,29.3L1440,24L1440,80L1392,80C1344,80,1248,80,1152,80C1056,80,960,80,864,80C768,80,672,80,576,80C480,80,384,80,288,80C192,80,96,80,48,80L0,80Z"/>
+      </svg>
+    </div>
+    <div class="footer-content">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon">🐠</div>
+            <div class="logo-text">
+              <span class="logo-main">DISKAN</span>
+              <span class="logo-sub">Kab. Subang</span>
+            </div>
+          </div>
+          <p>Dinas Perikanan Kabupaten Subang berkomitmen membangun sektor perikanan yang maju, mandiri, dan berkelanjutan untuk kesejahteraan masyarakat.</p>
+          <div class="footer-sosmed">
+            <a href="#" class="fs-btn">📘</a>
+            <a href="#" class="fs-btn">📸</a>
+            <a href="#" class="fs-btn">▶️</a>
+            <a href="#" class="fs-btn">🐦</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#hero">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#program">Program</a></li>
+            <li><a href="#statistik">Statistik</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#berita">Berita</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#">Perizinan Usaha</a></li>
+            <li><a href="#">Bantuan Benih</a></li>
+            <li><a href="#">Pelatihan & Diklat</a></li>
+            <li><a href="#">Uji Lab Kualitas</a></li>
+            <li><a href="#">Konsultasi Teknis</a></li>
+            <li><a href="#">Data & Statistik</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Kontak</h4>
+          <p>📍 Jl. Brigjen Katamso No. 1, Subang 41211</p>
+          <p>📞 (0260) 411234</p>
+          <p>📧 diskan@subangkab.go.id</p>
+          <p>🕐 Senin–Jumat, 08.00–16.00 WIB</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Dinas Perikanan Kabupaten Subang. Hak Cipta Dilindungi.</p>
+        <p>Dibuat dengan ❤️ untuk kemajuan perikanan Subang</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <!-- MODAL GALERI -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-img" id="modalImg"></div>
+      <div class="modal-info">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
